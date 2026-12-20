@@ -1,3 +1,7 @@
+> This repository is a custom patched edition of [Shiroha Quiz](https://github.com/reiqr/shiroha-quiz), migrating the UI to Material Design 3 with dynamic colors, compacting the exam bottom action bar with shared icon components, fixing theme tone and status bar handling, and adjusting the Release workflow.
+
+---
+
 <div align="center">
 
 <img src="assets/promo4.jpg" width="800" alt="Shiroha Quiz">
